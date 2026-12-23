@@ -8,15 +8,15 @@ export const BRAND = {
   tagline: 'Nourishment Over Sweetness',
   origin: 'Kalol, Gujarat',
   kitchenNote: 'Dedicated 1–2 person home kitchen · Small numbered weekly batches',
-  /** Replace with live WhatsApp number (country code + number, digits only) */
-  whatsappNumber: '919876543210',
+  /** Active WhatsApp number (country code + number, digits only) */
+  whatsappNumber: '13153355753',
   /** Human-readable display number */
-  whatsappDisplay: '+91 98765 43210',
+  whatsappDisplay: '+1 315 335 5753',
   /** Placeholder FSSAI number — replace before going live */
   fssaiNumber: 'FSSAI Reg. Pending (Placeholder: 207XXXXXXXXXXX)',
   instagramHandle: '@sattvapak.kalol',
   instagramUrl: 'https://instagram.com/sattvapak.kalol',
-  email: 'hello@sattvapak.in',
+  email: 'phetpatel30401@gmail.com',
   currentBatchLabel: 'Winter Batch No. 04',
   deliveryAreas: ['Kalol', 'Gandhinagar', 'West Ahmedabad'],
   announcement:
