@@ -87,6 +87,11 @@ export function Hero() {
                 <img
                   src={assetUrl('./images/trio-showcase.jpg')}
                   alt="Overhead editorial view of Sattva Pak winter specialty boxes filled with Adadiya Pak, Salam Pak, and Khajur Pak alongside brass-lid glass jars"
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
+                  width={1152}
+                  height={864}
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-espresso/25 via-transparent to-transparent pointer-events-none" />

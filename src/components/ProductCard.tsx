@@ -50,6 +50,10 @@ export function ProductCard({
           <img
             src={assetUrl(product.image)}
             alt={product.imageAlt}
+            loading="lazy"
+            decoding="async"
+            width={1152}
+            height={864}
             className={`w-full h-full object-cover ${imagePositionClass} transition-transform duration-700 ease-out group-hover:scale-[1.04]`}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-espresso/20 via-transparent to-transparent pointer-events-none" />

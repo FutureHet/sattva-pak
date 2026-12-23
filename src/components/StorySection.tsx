@@ -39,10 +39,11 @@ export function StorySection() {
             </p>
             <p>
               <strong className="font-medium text-espresso">{BRAND.name}</strong> began in our home
-              kitchen in {BRAND.origin} with a quieter conviction: winter food should feel deeply
-              grounding, gently sweet, and unmistakably homemade. By replacing sugar spikes with
-              whole dates or minimal unrefined desi jaggery, we let toasted nuts, slow-browned
-              ghee, and aromatic warming spices speak for themselves.
+              kitchen in {BRAND.origin} with a quieter conviction: winter food (locally sought as{' '}
+              <em>Shiyadu Pak</em> or <em>Siyadu Pak</em>) should feel deeply grounding, gently
+              sweet, and unmistakably homemade. By replacing sugar spikes with whole dates or
+              minimal unrefined desi jaggery, we let toasted nuts, slow-browned ghee, and aromatic
+              warming spices speak for themselves.
             </p>
             <p className="text-sm italic font-serif text-espresso/85 pt-1">
               Every batch is strictly culinary — prepared by hand for traditional seasonal

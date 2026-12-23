@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://futurehet.github.io/sattva-pak/sitemap.xml

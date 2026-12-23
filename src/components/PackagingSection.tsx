@@ -50,6 +50,8 @@ export function PackagingSection() {
                 <img
                   src={assetUrl(item.image)}
                   alt={item.alt}
+                  loading="lazy"
+                  decoding="async"
                   className={`w-full h-full transition-transform duration-700 ease-out group-hover:scale-[1.05] ${
                     item.id === 'crest-emblem' ? 'object-contain p-3 bg-alabaster' : 'object-cover'
                   }`}
