@@ -1,5 +1,7 @@
 # Sattva Pak — Artisanal Gujarati Winter Pak
 
+**Live Site:** https://futurehet.github.io/sattva-pak/
+
 A responsive, luxury editorial web application for **Sattva Pak**, a small-batch homemade Gujarati winter wellness food brand (*Shiyadu Pak*) based in **Kalol, Gujarat**, configured for static export and **GitHub Pages** deployment.
 
 ## Features
