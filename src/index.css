@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #faf6f0;
+    color: #2a211c;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Playfair Display", Georgia, Cambria, serif;
+  }
+}
+
+@layer utilities {
+  .hairline-t {
+    border-top: 1px solid #e0d5c8;
+  }
+  .hairline-b {
+    border-bottom: 1px solid #e0d5c8;
+  }
+  .editorial-rule {
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      rgba(194, 155, 82, 0) 0%,
+      rgba(194, 155, 82, 0.7) 50%,
+      rgba(194, 155, 82, 0) 100%
+    );
+  }
+  .paper-grain {
+    background-image: radial-gradient(rgba(42, 33, 28, 0.03) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+}
