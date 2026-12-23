@@ -4,8 +4,8 @@ import { ProductCard } from './ProductCard';
 
 const IMAGE_POSITIONS: Record<string, string> = {
   'adadiya-pak': 'object-center',
-  'salam-pak': 'object-[50%_50%]',
-  'khajur-pak': 'object-[50%_74%]',
+  'salam-pak': 'object-center',
+  'khajur-pak': 'object-center',
   'winter-trio-hamper': 'object-[50%_38%]',
 };
 

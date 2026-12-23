@@ -95,8 +95,8 @@ export const PRODUCTS: Product[] = [
     badge: 'House Favorite',
     description:
       'Coarse urad dal flour slowly darkened in pure ghee until deeply nutty, folded with golden edible gum, whole roasted almonds, and freshly ground warming spices.',
-    image: './images/adadiya-cover.jpg',
-    imageAlt: 'Sattva Pak Adadiya Pak matte cotton-paper box with gold and terracotta borders',
+    image: './images/adadiya-pak.jpg',
+    imageAlt: 'Artisanal ghee-roasted Adadiya Pak squares topped with slivered pistachios on parchment-lined ceramic plate',
     sweetenerTag: 'Low Desi Jaggery',
     weights: [
       { label: '200g', grams: 200, priceInr: 420, note: 'Tasting Jar' },
@@ -128,8 +128,8 @@ export const PRODUCTS: Product[] = [
     badge: 'Small Allocation',
     description:
       'Our most intricate cold-season confection — dense, aromatic, and deeply spiced with slow-pounded winter botanicals, melon seeds, dry coconut, and golden ghee.',
-    image: './images/trio-showcase.jpg',
-    imageAlt: 'Sattva Pak Salam Pak compartment and glass jar on parchment stone surface',
+    image: './images/salam-pak.jpg',
+    imageAlt: 'Golden-amber Salam Pak squares studded with edible gum crystals, melon seeds, and saffron strands',
     sweetenerTag: 'Minimal Unrefined Jaggery',
     weights: [
       { label: '200g', grams: 200, priceInr: 560, note: 'Apothecary Box' },
@@ -160,8 +160,8 @@ export const PRODUCTS: Product[] = [
     badge: 'Zero Added Sugar',
     description:
       'Glossy, soft-fudged seedless black dates folded gently in ghee with generous toasted almonds, cashews, walnuts, figs, and a subtle whisper of cardamom and poppy seeds.',
-    image: './images/trio-showcase.jpg',
-    imageAlt: 'Sattva Pak Khajur Pak studded with roasted nuts and poppy seeds',
+    image: './images/khajur-pak.jpg',
+    imageAlt: 'Deep-mahogany Khajur Pak date squares packed with roasted almonds, cashews, walnuts, and poppy seeds',
     sweetenerTag: '100% Date-Sweetened',
     weights: [
       { label: '200g', grams: 200, priceInr: 390, note: 'Everyday Jar' },
